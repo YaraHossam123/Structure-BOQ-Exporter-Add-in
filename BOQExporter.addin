@@ -1,0 +1,16 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<RevitAddIns>
+	<AddIn Type="Application">
+		<Name>BOQExporter</Name>
+		<Assembly>BOQExporter.dll</Assembly>
+		<FullClassName>BOQExporter.BOQExporterApp</FullClassName>
+		<Text>Structural BOQ Exporter</Text>
+		<Description>Exports Structural BOQ from Revit to Excel</Description>
+		<AddInId>
+			CD9DA4BA-B7B8-4D78-8C91-7E66D4566A40
+		</AddInId>
+		<VendorId>YaraHossam</VendorId>
+		<VendorDescription>BIM Developer, yaraahossam@gmail.com</VendorDescription>
+	</AddIn>
+</RevitAddIns>
+
